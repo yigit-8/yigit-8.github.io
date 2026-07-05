@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yigit Liman - AI / ML Deployment & Infrastructure Engineer</title>
+  <meta name="description" content="Yigit Liman - AI/ML deployment and infrastructure engineer in Munich. GPU infrastructure, LLM self-hosting, MLOps.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1f2933;
+      --muted: #52606d;
+      --line: #e4e7eb;
+      --accent: #1a56db;
+      --tag-bg: #f0f4f8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #15191e;
+        --text: #e4e7eb;
+        --muted: #9aa5b1;
+        --line: #2d333b;
+        --accent: #6ea8fe;
+        --tag-bg: #21262d;
+      }
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 24px 64px; }
+    header { display: flex; align-items: center; gap: 24px; }
+    header img {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      flex-shrink: 0;
+    }
+    header h1 { font-size: 2rem; letter-spacing: -0.02em; }
+    @media (max-width: 540px) {
+      header { flex-direction: column; align-items: flex-start; gap: 14px; }
+    }
+    header .role { color: var(--muted); font-size: 1.05rem; margin-top: 4px; }
+    .links { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.95rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    section { margin-top: 44px; }
+    h2 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+    .item { margin-bottom: 26px; }
+    .item-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px; }
+    .item-head h3 { font-size: 1.05rem; }
+    .where { color: var(--muted); font-size: 0.95rem; }
+    .when { color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
+    ul { padding-left: 20px; margin-top: 8px; }
+    li { margin-bottom: 6px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .tag {
+      background: var(--tag-bg);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 2px 9px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .skills-grid { display: grid; grid-template-columns: 140px 1fr; row-gap: 12px; column-gap: 16px; }
+    .skills-grid dt { font-weight: 600; font-size: 0.95rem; }
+    .skills-grid dd { color: var(--muted); font-size: 0.95rem; }
+    @media (max-width: 540px) {
+      .skills-grid { grid-template-columns: 1fr; row-gap: 4px; }
+      .skills-grid dd { margin-bottom: 10px; }
+    }
+    footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <img src="photo.jpg" alt="Yigit Liman">
+      <div>
+        <h1>Yigit Liman</h1>
+        <p class="role">AI / ML Deployment &amp; Infrastructure Engineer · Munich, Germany</p>
+        <nav class="links">
+          <a href="mailto:yigitlimann@gmail.com">yigitlimann@gmail.com</a>
+          <a href="https://www.linkedin.com/in/yigitliman/">LinkedIn</a>
+          <a href="https://github.com/yigit-8">GitHub</a>
+          <a href="https://yliman-churn-prediction.hf.space/docs">Live ML demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        Engineer with a software and systems-engineering background, currently completing an
+        M.Sc. in Artificial Intelligence at FAU Erlangen-Nuremberg while running production GPU
+        and AI infrastructure at the Technical University of Munich. Hands-on experience deploying
+        and serving machine-learning and large language models end-to-end, including a self-hosted
+        gpt-oss-120b deployment, plus a portfolio of MLOps projects covering experiment tracking,
+        model registry, drift monitoring and automated retraining. German at B1, actively
+        progressing toward B2.
+      </p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>IT Specialist (AI &amp; GPU Infrastructure)</h3>
+          <span class="when">07/2023 - present</span>
+        </div>
+        <p class="where">Technical University of Munich - Chair of Human-Centered Technologies for Learning</p>
+        <ul>
+          <li>Operate the chair's production GPU infrastructure (6 GPUs, ~40-50 researchers): job-queueing system, fair-use allocation, storage configuration and Prometheus monitoring; awarded the 2024 Performance Award.</li>
+          <li>Set up local AI infrastructure including a self-hosted gpt-oss-120b deployment for research use.</li>
+          <li>Built LLM usage analytics on top of the GPT API (most-used terms, CO2 and water footprint of usage).</li>
+          <li>Built the speech-recognition and speaker-diarization pipeline for a self-hosted data-collection platform (PyTorch, MATLAB); co-author on a paper in preparation.</li>
+          <li>Designed GPU-server, jump-host and internal / external network architecture.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>Computer Engineer</h3>
+          <span class="when">09/2019 - 10/2022</span>
+        </div>
+        <p class="where">Turkish Air Forces</p>
+        <ul>
+          <li>Led a team of engineers and technicians delivering critical infrastructure projects in a classified defense environment.</li>
+          <li>Operated and secured high-availability networks with Cisco technologies and proactive monitoring.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>Business Analyst (part-time)</h3>
+          <span class="when">10/2022 - 04/2023</span>
+        </div>
+        <p class="where">Expatrio GmbH (FinTech startup) - Berlin</p>
+        <ul>
+          <li>Linked IT and product teams, translating technical constraints into product decisions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigit-8/churn-prediction">Churn Prediction API</a></h3>
+          <span class="when"><a href="https://yliman-churn-prediction.hf.space/docs">live demo</a></span>
+        </div>
+        <p class="where">End-to-end ML service: XGBoost model behind FastAPI, MLflow experiment tracking and model registry with staged promotion, Evidently drift monitoring, Prometheus + Grafana service metrics, CI/CD with GitHub Actions.</p>
+        <div class="tags">
+          <span class="tag">XGBoost</span><span class="tag">MLflow</span><span class="tag">Evidently</span>
+          <span class="tag">FastAPI</span><span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigit-8/airflow-ml-pipeline">Automated Retraining Pipeline</a></h3>
+        </div>
+        <p class="where">Airflow DAGs that train on a schedule, detect data drift with a KS test and trigger retraining automatically.</p>
+        <div class="tags">
+          <span class="tag">Apache Airflow</span><span class="tag">MLflow</span><span class="tag">Docker Compose</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigit-8/document-qa">Document Q&amp;A (RAG)</a></h3>
+        </div>
+        <p class="where">Retrieval-augmented question answering over documents with source citations.</p>
+        <div class="tags">
+          <span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Claude API</span><span class="tag">FastAPI</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigit-8/ai-sentiment-api">AI Sentiment Analysis API</a></h3>
+        </div>
+        <p class="where">Containerized REST inference service serving a DistilBERT sentiment model, deployed on Hugging Face Spaces.</p>
+        <div class="tags">
+          <span class="tag">Transformers</span><span class="tag">PyTorch</span><span class="tag">FastAPI</span><span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <p style="margin-top: 4px;">
+        More on <a href="https://github.com/yigit-8">GitHub</a>: price regression, sensor anomaly
+        detection and CIFAR-10 image classification services, each with tests, Docker and CI.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills-grid">
+        <dt>AI / ML</dt>
+        <dd>LLM deployment and self-hosting, Hugging Face Transformers, PyTorch, XGBoost, scikit-learn, RAG (LangChain, ChromaDB), speech recognition</dd>
+        <dt>MLOps</dt>
+        <dd>MLflow (tracking, model registry), Apache Airflow, Evidently, FastAPI, Docker, GitHub Actions, GHCR, Hugging Face Spaces</dd>
+        <dt>Infrastructure</dt>
+        <dd>GPU cluster operations, Prometheus monitoring, Linux / Windows / macOS, VMware, Hyper-V, networking, storage</dd>
+        <dt>Programming</dt>
+        <dd>Python, Java, C / C++, Bash</dd>
+      </dl>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-head">
+          <h3>M.Sc. Artificial Intelligence (part-time)</h3>
+          <span class="when">09/2023 - present</span>
+        </div>
+        <p class="where">FAU Erlangen-Nuremberg - minor in Business Economics</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h3>Exchange, M.Sc. Computer Science</h3>
+          <span class="when">2022 - 2023</span>
+        </div>
+        <p class="where">HTWG Konstanz - IT Security, Cloud Computing</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <h3>B.Sc. Computer Engineering</h3>
+          <span class="when">2014 - 2019</span>
+        </div>
+        <p class="where">National Defense University, Air Force Academy - Istanbul</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>Yigit Liman · Munich · Turkish (native), English (professional), German (B1)</p>
+    </footer>
+
+  </div>
+</body>
+</html>
