@@ -95,7 +95,7 @@
         <p class="role">Information Technology Specialist @ Technical University of Munich | Master's in AI | AI Infrastructure</p>
         <p class="role" style="margin-top: 2px;">Munich, Germany</p>
         <nav class="links">
-          <a href="mailto:yigitlimann@gmail.com">yigitlimann@gmail.com</a>
+          <a href="#" id="email-link">Email</a>
           <a href="https://www.linkedin.com/in/yigitliman/">LinkedIn</a>
           <a href="https://github.com/yigit-8">GitHub</a>
         </nav>
@@ -126,11 +126,12 @@
         </div>
         <p class="where">Technical University of Munich - Chair of Human-Centered Technologies for Learning</p>
         <ul>
-          <li>Operate the chair's production GPU infrastructure (6 GPUs, ~40-50 researchers): job-queueing system, fair-use allocation, storage configuration and Prometheus monitoring; awarded the 2024 Performance Award.</li>
-          <li>Set up local AI infrastructure including a self-hosted large-language-model deployment for research use.</li>
-          <li>Built LLM usage analytics on top of the GPT API (most-used terms, CO2 and water footprint of usage).</li>
-          <li>Built the speech-recognition and speaker-diarization pipeline for a self-hosted data-collection platform (PyTorch, MATLAB); co-author on a paper in preparation.</li>
-          <li>Designed GPU-server, jump-host and internal / external network architecture.</li>
+          <li>Operate the chair's production GPU infrastructure (6 GPUs, ~40-50 researchers): built the job-queueing system, fair-use allocation and consumption calculations, and storage configuration; monitor the servers with Prometheus; awarded the 2024 Performance Award for reliability and performance improvements.</li>
+          <li>SHARP / Project INF: set up the local AI infrastructure on the informatics side, including a self-hosted large-language-model deployment for research use.</li>
+          <li>THAII: built measurement of AI usage through the GPT API (most-used terms, CO2 and water footprint of usage), turning real LLM usage into quantified signals.</li>
+          <li>BigBlueButton (LEAPS): contributed to a self-hosted video-conferencing and data-collection platform, then built the speech-recognition and speaker-diarization pipeline (PyTorch, MATLAB); co-author on a paper in preparation.</li>
+          <li>PEER: designed GPU-server, jump-host and internal / external network architecture and configuration.</li>
+          <li>Maintain open-source projects (Python, Java, C / C++) and automate operations with Bash; support Windows, macOS and Linux environments; integrate emerging technologies (humanoid robots, AR / VR, 3D printing) into educational systems.</li>
         </ul>
       </div>
 
@@ -141,8 +142,8 @@
         </div>
         <p class="where">Turkish Air Forces</p>
         <ul>
-          <li>Led a team of engineers and technicians delivering critical infrastructure projects in a classified defense environment.</li>
-          <li>Operated and secured high-availability networks with Cisco technologies and proactive monitoring.</li>
+          <li>Led a team of engineers and technicians delivering critical infrastructure projects under high-pressure, time-sensitive conditions in a classified defense environment.</li>
+          <li>Operated and secured high-availability military networks; network management and security via Cisco technologies, with proactive monitoring and continuous service availability.</li>
         </ul>
       </div>
 
@@ -151,9 +152,10 @@
           <h3>Business Analyst (part-time)</h3>
           <span class="when">10/2022 - 04/2023</span>
         </div>
-        <p class="where">Expatrio GmbH (FinTech startup) - Berlin</p>
+        <p class="where">Expatrio GmbH (FinTech startup) - Berlin, Germany</p>
         <ul>
-          <li>Linked IT and product teams, translating technical constraints into product decisions.</li>
+          <li>Acted as the link between the IT and product teams at a fast-moving Berlin FinTech startup, translating technical constraints into product decisions and aligning engineering capabilities with business goals.</li>
+          <li>Streamlined operational workflows for blocked accounts and health insurance, improving regulatory compliance and process efficiency.</li>
         </ul>
       </div>
     </section>
@@ -198,17 +200,17 @@
       </div>
       <div class="item">
         <div class="item-head">
-          <h3>Exchange, M.Sc. Computer Science</h3>
+          <h3>Exchange Program, M.Sc. Computer Science (via Istanbul Technical University)</h3>
           <span class="when">2022 - 2023</span>
         </div>
-        <p class="where">HTWG Konstanz - IT Security, Cloud Computing</p>
+        <p class="where">HTWG Konstanz, University of Applied Sciences - Focus: IT Security, Cloud Computing</p>
       </div>
       <div class="item">
         <div class="item-head">
           <h3>B.Sc. Computer Engineering</h3>
           <span class="when">2014 - 2019</span>
         </div>
-        <p class="where">National Defense University, Air Force Academy - Istanbul</p>
+        <p class="where">Dokuz Eylul University (2014 - 2016), completed at National Defense University, Air Force Academy - Istanbul (2016 - 2019)</p>
       </div>
     </section>
 
@@ -217,5 +219,14 @@
     </footer>
 
   </div>
+
+  <script>
+    (function () {
+      var user = "yigitlimann";
+      var domain = "gmail.com";
+      var link = document.getElementById("email-link");
+      link.href = "mailto:" + user + "@" + domain;
+    })();
+  </script>
 </body>
 </html>
