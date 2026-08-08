@@ -161,9 +161,11 @@
 
     <section id="projects">
       <h2>Projects</h2>
+
       <div class="item">
         <div class="item-head">
           <h3><a href="https://github.com/yigit-8/ai-sentiment-api">AI Sentiment Analysis API</a></h3>
+          <span class="when"><a href="https://yliman-ai-sentiment-api.hf.space">live demo</a></span>
         </div>
         <p class="where">Containerized REST inference service serving a DistilBERT sentiment model, deployed live on Hugging Face Spaces.</p>
         <div class="tags">
@@ -171,6 +173,67 @@
           <span class="tag">PyTorch</span><span class="tag">Docker</span>
         </div>
       </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigit-8/churn-prediction">Churn Prediction MLOps API</a></h3>
+          <span class="when"><a href="https://yliman-churn-prediction.hf.space/docs">live demo</a></span>
+        </div>
+        <p class="where">XGBoost churn service with a model registry, Evidently drift detection, Prometheus/Grafana monitoring and Kubernetes manifests.</p>
+        <div class="tags">
+          <span class="tag">XGBoost</span><span class="tag">MLflow</span>
+          <span class="tag">Evidently</span><span class="tag">Prometheus</span>
+          <span class="tag">Kubernetes</span><span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigit-8/llm-inference-server">LLM Inference Server</a></h3>
+        </div>
+        <p class="where">Continuous-batching inference server built from scratch over Hugging Face Transformers, with iteration-level scheduling and TTFT/throughput metrics.</p>
+        <div class="tags">
+          <span class="tag">PyTorch</span><span class="tag">Transformers</span>
+          <span class="tag">FastAPI</span><span class="tag">Prometheus</span>
+          <span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigit-8/gpu-scheduler">Fair-Share GPU Scheduler</a></h3>
+        </div>
+        <p class="where">Job scheduler for a shared GPU cluster: fair-share priority, EASY backfill and starvation-free job aging, with Prometheus metrics.</p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">FastAPI</span>
+          <span class="tag">Prometheus</span><span class="tag">Grafana</span>
+          <span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigit-8/document-qa">Document Q&amp;A (RAG)</a></h3>
+        </div>
+        <p class="where">Retrieval-augmented Q&amp;A over uploaded documents with source citations and a recall@k retrieval evaluation gate in CI.</p>
+        <div class="tags">
+          <span class="tag">LangChain</span><span class="tag">ChromaDB</span>
+          <span class="tag">Claude</span><span class="tag">FastAPI</span>
+          <span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigit-8/airflow-ml-pipeline">Airflow ML Pipeline</a></h3>
+        </div>
+        <p class="where">Scheduled end-to-end training pipeline with a quality gate and a drift monitor (KS test) that triggers automatic retraining.</p>
+        <div class="tags">
+          <span class="tag">Apache Airflow</span><span class="tag">MLflow</span>
+          <span class="tag">Docker Compose</span>
+        </div>
+      </div>
+
       <p>More on <a href="https://github.com/yigit-8">GitHub</a>.</p>
     </section>
 
