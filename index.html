@@ -39,7 +39,7 @@
       { "@type": "CollegeOrUniversity", "name": "HTWG Konstanz, University of Applied Sciences" },
       { "@type": "CollegeOrUniversity", "name": "National Defense University, Air Force Academy" }
     ],
-    "knowsAbout": ["AI Infrastructure", "GPU Cluster Operations", "MLOps", "LLM Inference", "PyTorch", "Kubernetes", "Prometheus"],
+    "knowsAbout": ["AI Infrastructure", "HPC", "GPU Cluster Operations", "MLOps", "LLM Inference", "LiteLLM", "Langfuse", "PyTorch", "Kubernetes", "Terraform", "AWS", "Prometheus", "Grafana"],
     "knowsLanguage": ["Turkish", "English", "German"],
     "sameAs": ["https://github.com/yigit-8", "https://www.linkedin.com/in/yigitliman/"]
   }
@@ -268,12 +268,11 @@
         </div>
         <p class="where">Technical University of Munich - Chair of Human-Centered Technologies for Learning</p>
         <ul>
-          <li>Operate the chair's production GPU infrastructure (6 GPUs, ~40-50 researchers): built the job-queueing system, fair-use allocation and consumption calculations, and storage configuration; monitor the servers with Prometheus; awarded the 2024 Performance Award for reliability and performance improvements.</li>
-          <li>SHARP / Project INF: set up the local AI infrastructure on the informatics side, including a self-hosted large-language-model deployment for research use.</li>
-          <li>THAII: built measurement of AI usage through the GPT API (most-used terms, CO2 and water footprint of usage), turning real LLM usage into quantified signals.</li>
-          <li>BigBlueButton (LEAPS): contributed to a self-hosted video-conferencing and data-collection platform, then built the speech-recognition and speaker-diarization pipeline (PyTorch, MATLAB); co-author on a paper in preparation.</li>
-          <li>PEER: designed GPU-server, jump-host and internal / external network architecture and configuration.</li>
-          <li>Maintain open-source projects (Python, Java, C / C++) and automate operations with Bash; support Windows, macOS and Linux environments; integrate emerging technologies (humanoid robots, AR / VR, 3D printing) into educational systems.</li>
+          <li>Operate the chair's production GPU and AI infrastructure (6 GPUs, ~40-50 researchers): built the job-queueing system, fair-use allocation and consumption calculations, and storage configuration; monitor the servers with Prometheus; awarded the 2024 Performance Award for reliability and performance improvements.</li>
+          <li>Run the AI infrastructure for a DFG-funded collaborative research centre: GPU server, model serving, a self-hosted large-language-model deployment for research use, and a GPT API behind a LiteLLM gateway.</li>
+          <li>Build measurement and analytics of AI usage through the GPT API (most-used terms, CO2 and water footprint), turning real LLM usage into quantified signals.</li>
+          <li>Built the speech-recognition and speaker-diarization pipeline (PyTorch, MATLAB) for a self-hosted video-conferencing and data-collection platform; co-author on a paper in preparation.</li>
+          <li>Design GPU-server, jump-host and internal / external network architecture; maintain open-source projects (Python, Java, C / C++) and automate operations with Bash; support Windows, macOS and Linux environments and integrate emerging technologies (humanoid robots, AR / VR, 3D printing) into educational systems.</li>
         </ul>
       </div>
 
@@ -357,10 +356,22 @@
         <div class="item-head">
           <h3><a href="https://github.com/yigit-8/ai-platform-lab">AI Platform Lab</a></h3>
         </div>
-        <p class="where">Infrastructure-as-code lab for an AI platform: Terraform with remote state, Kubernetes manifests, monitoring and a GitHub Actions pipeline.</p>
+        <p class="where">End-to-end internal AI platform: an LLM gateway with observability, provisioned and deployed entirely through infrastructure as code.</p>
+        <ul>
+          <li>Built an OpenAI-compatible LLM gateway with LiteLLM, including authentication and rate limiting.</li>
+          <li>Integrated self-hosted Langfuse for LLM observability: request tracing, token usage and latency.</li>
+          <li>Provisioned AWS infrastructure (S3, IAM) with Terraform using variables, outputs and remote state in an S3 backend.</li>
+          <li>Containerized a Python / Flask service with a custom Dockerfile and deployed it to Kubernetes (Deployment + Service, validated self-healing).</li>
+          <li>Set up Prometheus and Grafana for metrics collection and visualization.</li>
+          <li>Built a GitHub Actions CI pipeline validating Terraform on every push.</li>
+          <li>Applied least-privilege IAM, environment-variable credentials and cloud budget guardrails throughout.</li>
+        </ul>
         <div class="tags">
-          <span class="tag">Terraform</span><span class="tag">Kubernetes</span>
-          <span class="tag">GitHub Actions</span><span class="tag">Docker</span>
+          <span class="tag">LiteLLM</span><span class="tag">Langfuse</span>
+          <span class="tag">Terraform</span><span class="tag">AWS</span>
+          <span class="tag">Kubernetes</span><span class="tag">Docker</span>
+          <span class="tag">GitHub Actions</span><span class="tag">Prometheus</span>
+          <span class="tag">Grafana</span><span class="tag">Flask</span>
         </div>
       </div>
 
@@ -394,11 +405,11 @@
       <h2 id="skills-h">Skills</h2>
       <dl class="skills-grid">
         <dt>AI / ML</dt>
-        <dd>LLM deployment and self-hosting, OpenAI / GPT API integration, Hugging Face Transformers, PyTorch, model serving and inference APIs (FastAPI), speech recognition and speaker diarization, classical ML</dd>
+        <dd>LLM deployment and self-hosting, OpenAI-compatible LLM gateways (LiteLLM), LLM observability (Langfuse), OpenAI / GPT API integration, Hugging Face Transformers, PyTorch, model serving and inference APIs (FastAPI), speech recognition and speaker diarization, classical ML</dd>
         <dt>Infrastructure &amp; MLOps</dt>
-        <dd>GPU cluster operations, Prometheus monitoring, Docker, VMware, Hyper-V, Linux / Windows / macOS administration, network architecture, storage configuration, deployment / DevOps and CI workflows</dd>
+        <dd>GPU cluster operations, Kubernetes, Docker, Terraform (remote state on an S3 backend), AWS (S3, IAM), GitHub Actions and CI / CD, Prometheus and Grafana monitoring, VMware, Hyper-V, Linux / Windows / macOS administration, network architecture, storage configuration, deployment / DevOps workflows</dd>
         <dt>Programming</dt>
-        <dd>Python, Java, C / C++, Bash</dd>
+        <dd>Python, Java, C / C++, Bash; backend services (Flask, FastAPI)</dd>
         <dt>Other</dt>
         <dd>Secure IT architecture and network hardening, technical team leadership</dd>
       </dl>
