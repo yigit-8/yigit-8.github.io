@@ -238,7 +238,8 @@
         <span class="figure">AI &amp; HPC Infrastructure</span>
       </div>
       <div class="highlight">
-        <span class="figure">LLM deployment and inference APIs</span>
+        <span class="figure">B.Sc. Computer Engineering</span>
+        <span class="label">National Defense University, Air Force Academy</span>
       </div>
     </div>
 
@@ -247,13 +248,14 @@
     <section id="about" aria-labelledby="about-h">
       <h2 id="about-h">About</h2>
       <p>
-        Engineer with a software and systems-engineering background, currently completing an
-        M.Sc. in Artificial Intelligence at FAU Erlangen-Nuremberg while running production GPU
-        and AI infrastructure at the Technical University of Munich. Hands-on experience deploying
-        and serving machine-learning and large language models end-to-end, including a self-hosted
-        large-language-model deployment and a containerized NLP inference API, plus building
-        usage-analytics and ML pipelines around LLM APIs. Comfortable moving between
-        infrastructure, prototyping, and working directly with highly technical users.
+        I am an IT professional with a background in computer engineering, artificial intelligence,
+        research computing platforms, and secure network infrastructure. I currently manage IT
+        infrastructure and high-performance computing environments across several departments at the
+        Technical University of Munich. My goal is to combine IT infrastructure, software systems,
+        and AI to develop reliable, scalable platforms that address real-world challenges.
+      </p>
+      <p style="margin-top: 10px;">
+        Alongside this I am completing an M.Sc. in Artificial Intelligence at FAU Erlangen-Nuremberg.
         German at B1, actively progressing toward B2.
       </p>
     </section>
@@ -278,18 +280,6 @@
 
       <div class="item">
         <div class="item-head">
-          <h3>Computer Engineer</h3>
-          <span class="when">09/2019 - 10/2022</span>
-        </div>
-        <p class="where">Turkish Air Forces</p>
-        <ul>
-          <li>Led a team of engineers and technicians delivering critical infrastructure projects under high-pressure, time-sensitive conditions in a classified defense environment.</li>
-          <li>Operated and secured high-availability military networks; network management and security via Cisco technologies, with proactive monitoring and continuous service availability.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-head">
           <h3>Business Analyst (Working Student)</h3>
           <span class="when">10/2022 - 04/2023</span>
         </div>
@@ -299,10 +289,45 @@
           <li>Streamlined operational workflows for blocked accounts and health insurance, improving regulatory compliance and process efficiency.</li>
         </ul>
       </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>Computer Engineer</h3>
+          <span class="when">09/2019 - 10/2022</span>
+        </div>
+        <p class="where">Turkish Air Forces</p>
+        <ul>
+          <li>Led a team of engineers and technicians delivering critical infrastructure projects under high-pressure, time-sensitive conditions in a classified defense environment.</li>
+          <li>Operated and secured high-availability military networks; network management and security via Cisco technologies, with proactive monitoring and continuous service availability.</li>
+        </ul>
+      </div>
     </section>
 
     <section id="projects" aria-labelledby="projects-h">
       <h2 id="projects-h">Projects</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigitliman/ai-platform-lab">AI Platform Lab</a></h3>
+        </div>
+        <p class="where">End-to-end internal AI platform: an LLM gateway with observability, provisioned and deployed entirely through infrastructure as code.</p>
+        <ul>
+          <li>Built an OpenAI-compatible LLM gateway with LiteLLM, including authentication and rate limiting.</li>
+          <li>Integrated self-hosted Langfuse for LLM observability: request tracing, token usage and latency.</li>
+          <li>Provisioned AWS infrastructure (S3, IAM) with Terraform using variables, outputs and remote state in an S3 backend.</li>
+          <li>Containerized a Python / Flask service with a custom Dockerfile and deployed it to Kubernetes (Deployment + Service, validated self-healing).</li>
+          <li>Set up Prometheus and Grafana for metrics collection and visualization.</li>
+          <li>Built a GitHub Actions CI pipeline validating Terraform on every push.</li>
+          <li>Applied least-privilege IAM, environment-variable credentials and cloud budget guardrails throughout.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">LiteLLM</span><span class="tag">Langfuse</span>
+          <span class="tag">Terraform</span><span class="tag">AWS</span>
+          <span class="tag">Kubernetes</span><span class="tag">Docker</span>
+          <span class="tag">GitHub Actions</span><span class="tag">Prometheus</span>
+          <span class="tag">Grafana</span><span class="tag">Flask</span>
+        </div>
+      </div>
 
       <div class="item">
         <div class="item-head">
@@ -325,6 +350,17 @@
           <span class="tag">Python</span><span class="tag">FastAPI</span>
           <span class="tag">Prometheus</span><span class="tag">Grafana</span>
           <span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigitliman/pepper-games">Pepper Robot Voice Games</a></h3>
+        </div>
+        <p class="where">Voice-driven games, a tablet kiosk and a web admin panel for a SoftBank Pepper robot, with answers generated by a self-hosted LLM.</p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">naoqi SDK</span>
+          <span class="tag">Whisper</span><span class="tag">gpt-oss-120b</span>
         </div>
       </div>
 
@@ -354,29 +390,6 @@
 
       <div class="item">
         <div class="item-head">
-          <h3><a href="https://github.com/yigitliman/ai-platform-lab">AI Platform Lab</a></h3>
-        </div>
-        <p class="where">End-to-end internal AI platform: an LLM gateway with observability, provisioned and deployed entirely through infrastructure as code.</p>
-        <ul>
-          <li>Built an OpenAI-compatible LLM gateway with LiteLLM, including authentication and rate limiting.</li>
-          <li>Integrated self-hosted Langfuse for LLM observability: request tracing, token usage and latency.</li>
-          <li>Provisioned AWS infrastructure (S3, IAM) with Terraform using variables, outputs and remote state in an S3 backend.</li>
-          <li>Containerized a Python / Flask service with a custom Dockerfile and deployed it to Kubernetes (Deployment + Service, validated self-healing).</li>
-          <li>Set up Prometheus and Grafana for metrics collection and visualization.</li>
-          <li>Built a GitHub Actions CI pipeline validating Terraform on every push.</li>
-          <li>Applied least-privilege IAM, environment-variable credentials and cloud budget guardrails throughout.</li>
-        </ul>
-        <div class="tags">
-          <span class="tag">LiteLLM</span><span class="tag">Langfuse</span>
-          <span class="tag">Terraform</span><span class="tag">AWS</span>
-          <span class="tag">Kubernetes</span><span class="tag">Docker</span>
-          <span class="tag">GitHub Actions</span><span class="tag">Prometheus</span>
-          <span class="tag">Grafana</span><span class="tag">Flask</span>
-        </div>
-      </div>
-
-      <div class="item">
-        <div class="item-head">
           <h3><a href="https://github.com/yigitliman/document-qa">Document Q&amp;A (RAG)</a></h3>
         </div>
         <p class="where">Retrieval-augmented Q&amp;A over uploaded documents with source citations and a recall@k retrieval evaluation gate in CI.</p>
@@ -398,7 +411,54 @@
         </div>
       </div>
 
-      <p>More on <a href="https://github.com/yigitliman">GitHub</a>.</p>
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigitliman/mlops-sentiment-pipeline">MLOps Sentiment Pipeline</a></h3>
+        </div>
+        <p class="where">Sentiment pipeline with experiment tracking, drift detection and a two-service Docker Compose stack.</p>
+        <div class="tags">
+          <span class="tag">DistilBERT</span><span class="tag">MLflow</span>
+          <span class="tag">Evidently</span><span class="tag">FastAPI</span>
+          <span class="tag">Docker Compose</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigitliman/price-prediction">Price Prediction API</a></h3>
+        </div>
+        <p class="where">California house-price regression service with experiment tracking and drift reporting.</p>
+        <div class="tags">
+          <span class="tag">XGBoost</span><span class="tag">MLflow</span>
+          <span class="tag">Evidently</span><span class="tag">FastAPI</span>
+          <span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigitliman/anomaly-detection">Sensor Anomaly Detection</a></h3>
+        </div>
+        <p class="where">Unsupervised anomaly detection over sensor telemetry, served as an API with tracking and drift reporting.</p>
+        <div class="tags">
+          <span class="tag">IsolationForest</span><span class="tag">MLflow</span>
+          <span class="tag">Evidently</span><span class="tag">FastAPI</span>
+          <span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3><a href="https://github.com/yigitliman/image-classifier">Image Classifier</a></h3>
+        </div>
+        <p class="where">CIFAR-10 convolutional network served over an inference API, with training tracked in MLflow.</p>
+        <div class="tags">
+          <span class="tag">PyTorch</span><span class="tag">MLflow</span>
+          <span class="tag">FastAPI</span><span class="tag">Docker</span>
+        </div>
+      </div>
+
+      <p>Every project ships with tests, a Dockerfile and a GitHub Actions pipeline. More on <a href="https://github.com/yigitliman">GitHub</a>.</p>
     </section>
 
     <section id="skills" aria-labelledby="skills-h">
@@ -423,13 +483,19 @@
           <span class="when">09/2023 - present</span>
         </div>
         <p class="where">FAU Erlangen-Nuremberg - minor in Business Economics</p>
+        <ul>
+          <li>Deep learning, pattern recognition, pattern analysis and AI systems projects.</li>
+        </ul>
       </div>
       <div class="item">
         <div class="item-head">
           <h3>Exchange Program, M.Sc. Computer Science (via Istanbul Technical University)</h3>
           <span class="when">2022 - 2023</span>
         </div>
-        <p class="where">HTWG Konstanz, University of Applied Sciences - Focus: IT Security, Cloud Computing</p>
+        <p class="where">HTWG Konstanz, University of Applied Sciences</p>
+        <ul>
+          <li>Dynamic web services, cloud computing and IT security.</li>
+        </ul>
       </div>
       <div class="item">
         <div class="item-head">
@@ -437,6 +503,11 @@
           <span class="when">2014 - 2019</span>
         </div>
         <p class="where">Dokuz Eylul University (2014 - 2016), completed at National Defense University, Air Force Academy - Istanbul (2016 - 2019)</p>
+        <ul>
+          <li>GPA 3.41 / 4.00 (German equivalent 1.8).</li>
+          <li>Air Force Academy coursework: algorithms and programming, data structures, computer networks, software development.</li>
+          <li>Flight training on Cessna 172S, T-41D, SF-260D and KT-1T, including solo flights.</li>
+        </ul>
       </div>
     </section>
 
